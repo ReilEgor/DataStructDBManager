@@ -1,0 +1,13 @@
+header{
+    background-color: #ff4444;
+    grid-row: 1/2;
+    grid-column: 1/2;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border-radius: 0 0 10px 10px;
+}

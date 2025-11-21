@@ -1,0 +1,39 @@
+{{define "main"}}
+<main>
+    <div class="container">
+        <div class="info-box">
+            <p>Key (unique, integer)</p>
+            <input type="text" id="styled-input" class="input-field" placeholder="Красивое поле">
+        </div>
+        <div class="stats">
+            <div class="stat-item">
+                <span>Elements in the tree:</span>
+                <span class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span>Average comparisons:</span>
+                <span class="stat-value">0</span>
+            </div>
+        </div>
+        <div class="controls">
+            <button class="btn-add" onclick="addNode()">Add</button>
+            <button class="btn-find" onclick="findNode()">Find</button>
+            <button class="btn-edit" onclick="editNode()">Edit</button>
+            <button class="btn-remove" onclick="removeNode()">Remove</button>
+            <button class="btn-fill-random" onclick="fillRandom()">Fill in 10<sup>3</sup> random</button>
+        </div>
+
+        <div class="data">
+            <input type="text" id="data-input" class="input-field" placeholder="Enter the data">
+        </div>
+
+        <div class="tree-area">
+            <div class="tree-placeholder">
+                The tree is empty. Add elements for visualization.
+            </div>
+        </div>
+
+    </div>
+
+</main>
+{{end}}
