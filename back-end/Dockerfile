@@ -14,4 +14,7 @@ RUN go build -o main ./cmd/server/
 FROM alpine:3.18
 WORKDIR /app
 COPY --from=builder /app/main .
+
+RUN mkdir -p /app/data
+
 CMD ["./main"]

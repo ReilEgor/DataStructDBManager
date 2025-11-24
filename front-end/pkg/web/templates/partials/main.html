@@ -3,7 +3,7 @@
     <div class="container">
         <div class="info-box">
             <p>Key (unique, integer)</p>
-            <input type="text" id="styled-input" class="input-field" placeholder="Красивое поле">
+            <input type="text" id="key-input" class="input-field" placeholder="identifier">
         </div>
         <div class="stats">
             <div class="stat-item">
@@ -11,8 +11,12 @@
                 <span class="stat-value">0</span>
             </div>
             <div class="stat-item">
-                <span>Average comparisons:</span>
-                <span class="stat-value">0</span>
+                <span>Red nodes:</span>
+                <span class="stat-value red-count">0</span>
+            </div>
+            <div class="stat-item">
+                <span>Black nodes:</span>
+                <span class="stat-value black-count">0</span>
             </div>
         </div>
         <div class="controls">
@@ -21,13 +25,15 @@
             <button class="btn-edit" onclick="editNode()">Edit</button>
             <button class="btn-remove" onclick="removeNode()">Remove</button>
             <button class="btn-fill-random" onclick="fillRandom()">Fill in 10<sup>3</sup> random</button>
+            <button class="btn-find-root" onclick="findRoot()">Find Root</button>
+            <button class="btn-clear" onclick="clearTree()">Clear Tree</button>
         </div>
 
         <div class="data">
             <input type="text" id="data-input" class="input-field" placeholder="Enter the data">
         </div>
 
-        <div class="tree-area">
+        <div class="tree-area" id="tree">
             <div class="tree-placeholder">
                 The tree is empty. Add elements for visualization.
             </div>

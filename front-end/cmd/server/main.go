@@ -5,14 +5,22 @@ import (
 	"html/template"
 	"io/fs"
 	"net/http"
+	"time"
 
+	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
 )
 
 func main() {
 	server := gin.New()
-	server.Use(gin.Logger())
-	server.Use(gin.Recovery())
+	server.Use(cors.New(cors.Config{
+		AllowOrigins:     []string{"*"},
+		AllowMethods:     []string{"GET", "POST", "PUT", "DELETE", "OPTIONS"},
+		AllowHeaders:     []string{"Origin", "Content-Type", "Accept", "Authorization"},
+		ExposeHeaders:    []string{"Content-Length"},
+		AllowCredentials: true,
+		MaxAge:           12 * time.Hour,
+	}))
 	tmpl := template.Must(template.New("").ParseFS(web.TemplateFS, "templates/*.html", "templates/partials/*.html"))
 	server.SetHTMLTemplate(tmpl)
 	staticFS, _ := fs.Sub(web.StaticFS, "static")

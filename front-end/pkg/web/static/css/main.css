@@ -81,6 +81,7 @@ main{
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: #5b5b5b;
 }
 
 .stat-item {
@@ -126,4 +127,50 @@ button:hover {
     background: #9b1d9b;
     grid-column: 1 / 3;
 }
+.btn-find-root{
+    background: #ff7000;
+    grid-column: 1 / 3;
+}
+.btn-clear{
+    background: #05b7d2;
+    grid-column: 1 / 3;
+}
+.node circle {
+    fill: #fff;
+    stroke: #000000;
+    stroke-width: 3px;
+}
 
+.node.red circle {
+    fill: #ff0000;
+}
+
+.node.black circle {
+    fill: #000000;
+}
+
+.node text {
+    font: 12px sans-serif;
+    font-weight: bold;
+    fill: white;
+}
+
+.link {
+    fill: none;
+    stroke: #ccc;
+    stroke-width: 2px;
+}
+
+.node-label {
+    font-size: 10px;
+}
+
+.red-count {
+     color: #e74c3c;
+     font-weight: bold;
+ }
+
+.black-count {
+    color: #2c3e50;
+    font-weight: bold;
+}
